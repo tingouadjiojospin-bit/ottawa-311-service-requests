@@ -63,6 +63,8 @@ GROUP BY category;
 
 A 4-page report built in Power BI Desktop with a star schema (fact table, ward table and a DAX date table) and 9 DAX measures.
 
+**[Download the Power BI file (.pbix)](https://github.com/tingouadjiojospin-bit/ottawa-311-service-requests/releases/download/v1.0/ottawa_311_dashboard.pbix)** (27 MB, from the v1.0 release)
+
 **Overview:** volume, resolution rate, median days to resolve and online share, with monthly trend by category.
 
 ![Power BI overview](assets/powerbi_overview.png)
