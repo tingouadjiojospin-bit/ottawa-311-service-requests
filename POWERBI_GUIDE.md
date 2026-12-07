@@ -58,7 +58,7 @@ CALCULATE ( MEDIAN ( service_requests[resolution_days] ), service_requests[statu
 
 Resolved Within 1 Day % =
 DIVIDE (
-    CALCULATE ( [Total Requests], service_requests[resolution_days] <= 1 ),
+    CALCULATE ( [Total Requests], service_requests[resolution_days] <= 1 && NOT ISBLANK ( service_requests[resolution_days] ) ),
     CALCULATE ( [Total Requests], NOT ISBLANK ( service_requests[resolution_days] ) )
 )
 
@@ -76,7 +76,7 @@ VAR LastYear = CALCULATE ( [Total Requests], SAMEPERIODLASTYEAR ( Calendar[Date]
 RETURN DIVIDE ( [Total Requests] - LastYear, LastYear )
 ~~~
 
-Note: `resolution_days` is empty for the 160,744 requests closed in the May 2026 mass closure (`bulk_closed` = True), so they are not counted in the resolution time measures.
+Note: `resolution_days` is empty for the 160,744 requests closed in the May 2026 mass closure (`bulk_closed` = True), so they are not counted in the resolution time measures. In DAX an empty value is treated as 0 in a comparison like <= 1, which is why the measure also checks NOT ISBLANK.
 
 Format the % measures as percentage and `Median Days to Resolve` with 0 decimals.
 
