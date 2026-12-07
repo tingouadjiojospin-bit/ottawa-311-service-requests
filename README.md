@@ -9,10 +9,10 @@ and prepares a clean model for a **Power BI** dashboard.
 
 ## Key findings
 
-- **Garbage and Recycling is 1 request out of 3** (31.9%). The most common single request is a missed organics (green bin) pickup, with 53,843 requests.
+- **Garbage and Recycling is 1 request out of 3** (31.9%). The most common single request type is organics (green bin) collection, with 53,843 requests.
 - **Response time depends a lot on the service.** 96% of parking complaints are closed within a day, but the median for Roads and Transportation is **162 days**.
 - **Downtown wards use 311 the most.** Somerset has 489 requests per 1,000 residents in 2025, followed by Kitchissippi, Rideau-Vanier and Capital. Urban wards average 349 per 1,000 residents, against 309 for suburban and 306 for rural wards.
-- **One storm can change the whole picture.** In July 2026 there were **7,233 basement flooding requests** in one month, which explains the big spike in Water and the Environment.
+- **One event can change the whole picture.** In July 2026 there were **7,233 basement flooding requests** in one month, which explains the big spike in Water and the Environment.
 - **Online is now the main channel.** Online requests went from 46.6% of the total in 2025 to 50.8% in 2026. Phone and walk-in requests are now under 2%.
 - **Weekdays are twice as busy** as weekends (about 1,200 requests per day against 580).
 - **Backlog:** 26,691 requests are still active. Roads and Transportation has 10,809 of them, and 7,767 have been open for more than 90 days.
