@@ -48,7 +48,7 @@ WITH ranked AS (
            ROW_NUMBER() OVER (PARTITION BY category ORDER BY resolution_days) AS rn,
            COUNT(*)     OVER (PARTITION BY category)                          AS n
     FROM service_requests
-    WHERE status = 'Resolved' AND resolution_days IS NOT NULL
+    WHERE status = 'Resolved' AND resolution_days IS NOT NULL AND category <> 'Other'
 )
 SELECT category,
        MAX(n)                                                            AS resolved_requests,
@@ -121,3 +121,14 @@ FROM service_requests
 WHERE status = 'Active'
 GROUP BY category
 ORDER BY active_requests DESC;
+
+-- name: 11_bulk_closures
+-- data quality check: requests closed in the May 2026 mass closure (no real resolution date)
+SELECT category,
+       COUNT(*)                                     AS resolved_requests,
+       SUM(bulk_closed)                             AS bulk_closed,
+       ROUND(100.0 * SUM(bulk_closed) / COUNT(*), 1) AS pct_bulk_closed
+FROM service_requests
+WHERE status = 'Resolved'
+GROUP BY category
+ORDER BY bulk_closed DESC;

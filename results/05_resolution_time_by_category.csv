@@ -1,13 +1,12 @@
 category,resolved_requests,mean_days,median_days,p90_days,pct_within_1_day
-Parking Control Enforcement,102921,5.5,0.0,1,96.1
-Garbage and Recycling,223219,16.3,2.0,22,41.9
-Bylaw Services,111981,32.8,4.0,95,39.8
-Other,2,19.0,19.0,0,50.0
-Health and Safety,2275,162.3,109.0,405,22.1
-Recreation and Culture,14813,163.2,120.0,373,16.2
-Citizen Services,8209,163.8,120.0,383,7.6
-Water and the Environment,102681,170.7,134.0,396,14.1
-City Facilities,2070,178.9,137.5,427,7.4
-Roads and Transportation,106757,201.9,162.0,442,10.5
-Licenses and Permits,1809,200.9,197.0,429,5.6
-Social Community Service,3900,201.3,206.0,436,9.5
+Parking Control Enforcement,102880,5.3,0.0,1,96.1
+Health and Safety,964,15.2,1.0,33,52.2
+Garbage and Recycling,219263,12.9,2.0,21,42.7
+Recreation and Culture,6714,22.2,3.0,58,35.7
+Bylaw Services,108847,25.7,3.0,71,41.0
+City Facilities,695,13.7,4.0,33,22.2
+Roads and Transportation,31254,40.4,4.0,113,36.0
+Social Community Service,1710,112.7,4.0,494,21.6
+Water and the Environment,43724,32.0,7.0,83,33.1
+Citizen Services,3211,51.9,8.0,148,19.4
+Licenses and Permits,629,57.2,15.0,136,16.1

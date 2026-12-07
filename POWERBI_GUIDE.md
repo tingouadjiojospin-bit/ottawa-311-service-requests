@@ -58,8 +58,8 @@ CALCULATE ( MEDIAN ( service_requests[resolution_days] ), service_requests[statu
 
 Resolved Within 1 Day % =
 DIVIDE (
-    CALCULATE ( [Total Requests], service_requests[status] = "Resolved", service_requests[resolution_days] <= 1 ),
-    [Resolved Requests]
+    CALCULATE ( [Total Requests], service_requests[resolution_days] <= 1 ),
+    CALCULATE ( [Total Requests], NOT ISBLANK ( service_requests[resolution_days] ) )
 )
 
 Online Share % =
@@ -75,6 +75,8 @@ Requests YoY % =
 VAR LastYear = CALCULATE ( [Total Requests], SAMEPERIODLASTYEAR ( Calendar[Date] ) )
 RETURN DIVIDE ( [Total Requests] - LastYear, LastYear )
 ~~~
+
+Note: `resolution_days` is empty for the 160,744 requests closed in the May 2026 mass closure (`bulk_closed` = True), so they are not counted in the resolution time measures.
 
 Format the % measures as percentage and `Median Days to Resolve` with 0 decimals.
 
@@ -110,7 +112,8 @@ With no filter, the report should show:
 | Total Requests | 717,607 |
 | Resolution Rate % | 94.8% |
 | Requests per 1,000 Residents, Somerset, 2025 | 488.7 |
-| Median Days to Resolve, Roads and Transportation | 162 |
+| Median Days to Resolve, Roads and Transportation | 4 |
+| Resolved Within 1 Day %, Parking Control Enforcement | 96.1% |
 
 ## 7. Share it
 

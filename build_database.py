@@ -71,8 +71,16 @@ def load_requests():
     df = df[df["opened_date"].notna()].copy()
     df["channel_group"] = df["channel"].map(CHANNEL_GROUPS).fillna("Other")
     days = (df["closed_date"] - df["opened_date"]).dt.days
-    df["resolution_days"] = days.where((df["status"] == "Resolved") & (days >= 0)).astype("Int64")
+    # In May 2026 the City closed a very large number of old requests in a few days
+    # (up to 30 times a normal day). For these requests the closed date is not a real
+    # resolution date, so they are flagged and left out of the resolution time.
+    daily = df.loc[df["status"] == "Resolved", "closed_date"].value_counts()
+    bulk_days = daily[daily > 10 * daily.median()].index
+    df["bulk_closed"] = (df["status"] == "Resolved") & df["closed_date"].isin(bulk_days) & (days > 7)
+    keep = (df["status"] == "Resolved") & (days >= 0) & ~df["bulk_closed"]
+    df["resolution_days"] = days.where(keep).astype("Int64")
     df.loc[df["ward"].notna() & ~df["ward"].between(1, 24), "ward"] = pd.NA
+    print("bulk closing days:", [f"{x:%Y-%m-%d}" for x in sorted(bulk_days)], "requests flagged:", int(df["bulk_closed"].sum()))
     return df.sort_values("opened_date").reset_index(drop=True)
 
 
@@ -115,7 +123,7 @@ def save_sqlite(requests, wards):
 def save_powerbi(requests, wards):
     PBI.mkdir(parents=True, exist_ok=True)
     cols = ["request_id", "status", "category", "description", "channel", "channel_group",
-            "ward", "opened_date", "closed_date", "resolution_days"]
+            "ward", "opened_date", "closed_date", "resolution_days", "bulk_closed"]
     requests[cols].to_parquet(PBI / "service_requests.parquet", index=False)
     wards.to_csv(PBI / "wards.csv", index=False)
 

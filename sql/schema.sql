@@ -19,5 +19,6 @@ CREATE TABLE service_requests (
     latitude        REAL,
     longitude       REAL,
     channel_group   TEXT,           -- Online, Phone, In person, City staff
-    resolution_days INTEGER         -- only for resolved requests
+    resolution_days INTEGER,        -- only for resolved requests, empty for bulk closures
+    bulk_closed     INTEGER         -- 1 if closed in the May 2026 mass closure
 );

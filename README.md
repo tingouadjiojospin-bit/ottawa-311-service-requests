@@ -10,7 +10,8 @@ and prepares a clean model for a **Power BI** dashboard.
 ## Key findings
 
 - **Garbage and Recycling is 1 request out of 3** (31.9%). The most common single request type is organics (green bin) collection, with 53,843 requests.
-- **Response time depends a lot on the service.** 96% of parking complaints are closed within a day, but the median for Roads and Transportation is **162 days**.
+- **Response time depends a lot on the service.** 96% of parking complaints are closed within a day. The median is 4 days for Roads and Transportation, 7 days for Water and the Environment and 15 days for Licenses and Permits.
+- **Data quality issue found:** between May 14 and May 22, 2026 the City closed **160,744 old requests** in 9 days (up to 23,000 per day, against about 680 on a normal day). Their closed date is not a real resolution date, so they are flagged and left out of the resolution times. Without this step, the median for Roads and Transportation would be 162 days instead of 4.
 - **Downtown wards use 311 the most.** Somerset has 489 requests per 1,000 residents in 2025, followed by Kitchissippi, Rideau-Vanier and Capital. Urban wards average 349 per 1,000 residents, against 309 for suburban and 306 for rural wards.
 - **One event can change the whole picture.** In July 2026 there were **7,233 basement flooding requests** in one month, which explains the big spike in Water and the Environment.
 - **Online is now the main channel.** Online requests went from 46.6% of the total in 2025 to 50.8% in 2026. Phone and walk-in requests are now under 2%.
@@ -39,6 +40,7 @@ All queries are in [`sql/analysis.sql`](sql/analysis.sql) and their results are 
 | 08 | Channel mix by year | window share (SUM OVER PARTITION) |
 | 09 | Day of week pattern | CASE, COUNT DISTINCT |
 | 10 | Active backlog and age of open requests | julianday, subquery |
+| 11 | Data quality check: mass closures by category | conditional sums |
 
 Example: SQLite has no MEDIAN function, so query 05 computes it with window functions:
 
@@ -73,14 +75,15 @@ The data model, DAX measures and report pages are explained step by step in [`PO
 Data from the City of Ottawa, used under the Open Government Licence - City of Ottawa.
 
 **Cleaning steps:** keep the English part of the bilingual labels, replace the `\N` markers with real missing values,
-parse the dates, compute the resolution time only for resolved requests, group the 11 channels into 4 groups
+parse the dates, compute the resolution time only for resolved requests, flag the May 2026 mass closures (days with more than 10 times the normal number of closures), group the 11 channels into 4 groups
 (Online, City staff, Phone, In person) and remove duplicate request IDs. One malformed line in the source file is skipped.
 
 ## Limitations
 
 - 10.6% of the requests have no ward, so they are left out of the ward comparison.
 - Population is from the 2021 Census while requests are from 2025, so rates per 1,000 residents are approximate.
-- Resolution time only counts closed requests. Recent requests that take a long time are not closed yet, so 2026 times look a bit shorter than they really are.
+- Resolution time only counts closed requests that were not part of the May 2026 mass closure. Many of the flagged requests were probably slow ones, so real times for some categories (Roads, Water) are likely longer than shown.
+- Recent requests that take a long time are not closed yet, so 2026 times look a bit shorter than they really are.
 - December 2026 is a partial month (data until December 7).
 
 ## How to run
@@ -98,7 +101,7 @@ python run_analysis.py     # runs the SQL queries, saves results/ and assets/
 ├── run_analysis.py        # run the SQL queries and draw the charts
 ├── sql/
 │   ├── schema.sql         # tables
-│   └── analysis.sql       # 10 analysis queries
+│   └── analysis.sql       # 11 analysis queries
 ├── data/powerbi/          # clean files for Power BI
 ├── results/               # query results (CSV)
 ├── assets/                # charts
