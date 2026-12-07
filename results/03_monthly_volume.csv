@@ -1,0 +1,267 @@
+month,category,requests
+2025-01,Garbage and Recycling,11346
+2025-01,Parking Control Enforcement,3619
+2025-01,Roads and Transportation,3346
+2025-01,Bylaw Services,3029
+2025-01,Water and the Environment,1943
+2025-01,Citizen Services,314
+2025-01,Recreation and Culture,127
+2025-01,City Facilities,94
+2025-01,Social Community Service,83
+2025-01,Licenses and Permits,77
+2025-01,Health and Safety,69
+2025-02,Garbage and Recycling,8582
+2025-02,Roads and Transportation,7831
+2025-02,Parking Control Enforcement,6976
+2025-02,Bylaw Services,2871
+2025-02,Water and the Environment,2123
+2025-02,Citizen Services,319
+2025-02,Social Community Service,119
+2025-02,Recreation and Culture,116
+2025-02,City Facilities,94
+2025-02,Licenses and Permits,76
+2025-02,Health and Safety,65
+2025-03,Garbage and Recycling,9829
+2025-03,Roads and Transportation,8769
+2025-03,Parking Control Enforcement,4154
+2025-03,Bylaw Services,3879
+2025-03,Water and the Environment,3296
+2025-03,Citizen Services,382
+2025-03,Recreation and Culture,266
+2025-03,Social Community Service,188
+2025-03,City Facilities,126
+2025-03,Health and Safety,102
+2025-03,Licenses and Permits,91
+2025-03,Other,1
+2025-04,Garbage and Recycling,10879
+2025-04,Water and the Environment,6104
+2025-04,Roads and Transportation,5671
+2025-04,Bylaw Services,5341
+2025-04,Parking Control Enforcement,3576
+2025-04,Recreation and Culture,609
+2025-04,Citizen Services,319
+2025-04,Social Community Service,270
+2025-04,City Facilities,116
+2025-04,Health and Safety,99
+2025-04,Licenses and Permits,89
+2025-05,Garbage and Recycling,12469
+2025-05,Bylaw Services,6674
+2025-05,Water and the Environment,6286
+2025-05,Roads and Transportation,5635
+2025-05,Parking Control Enforcement,4098
+2025-05,Recreation and Culture,1144
+2025-05,Citizen Services,501
+2025-05,Social Community Service,251
+2025-05,Health and Safety,119
+2025-05,City Facilities,118
+2025-05,Licenses and Permits,115
+2025-06,Garbage and Recycling,11734
+2025-06,Bylaw Services,7459
+2025-06,Water and the Environment,6318
+2025-06,Roads and Transportation,4623
+2025-06,Parking Control Enforcement,3783
+2025-06,Recreation and Culture,1278
+2025-06,Citizen Services,410
+2025-06,Social Community Service,247
+2025-06,Health and Safety,132
+2025-06,City Facilities,109
+2025-06,Licenses and Permits,104
+2025-07,Garbage and Recycling,12417
+2025-07,Bylaw Services,6852
+2025-07,Water and the Environment,6273
+2025-07,Roads and Transportation,4492
+2025-07,Parking Control Enforcement,3956
+2025-07,Recreation and Culture,1336
+2025-07,Citizen Services,487
+2025-07,Social Community Service,396
+2025-07,Health and Safety,139
+2025-07,Licenses and Permits,111
+2025-07,City Facilities,90
+2025-08,Garbage and Recycling,11009
+2025-08,Bylaw Services,6183
+2025-08,Water and the Environment,5102
+2025-08,Parking Control Enforcement,3807
+2025-08,Roads and Transportation,3620
+2025-08,Recreation and Culture,976
+2025-08,Citizen Services,456
+2025-08,Social Community Service,208
+2025-08,Health and Safety,199
+2025-08,Licenses and Permits,116
+2025-08,City Facilities,92
+2025-09,Garbage and Recycling,11120
+2025-09,Bylaw Services,5263
+2025-09,Water and the Environment,5074
+2025-09,Parking Control Enforcement,4239
+2025-09,Roads and Transportation,3805
+2025-09,Recreation and Culture,669
+2025-09,Citizen Services,366
+2025-09,Social Community Service,276
+2025-09,Licenses and Permits,140
+2025-09,Health and Safety,108
+2025-09,City Facilities,80
+2025-10,Garbage and Recycling,9845
+2025-10,Bylaw Services,4507
+2025-10,Water and the Environment,4382
+2025-10,Parking Control Enforcement,4118
+2025-10,Roads and Transportation,3707
+2025-10,Recreation and Culture,455
+2025-10,Citizen Services,396
+2025-10,Social Community Service,293
+2025-10,Health and Safety,112
+2025-10,Licenses and Permits,97
+2025-10,City Facilities,88
+2025-11,Garbage and Recycling,10629
+2025-11,Parking Control Enforcement,4146
+2025-11,Roads and Transportation,3673
+2025-11,Bylaw Services,3501
+2025-11,Water and the Environment,2759
+2025-11,Citizen Services,407
+2025-11,Recreation and Culture,288
+2025-11,Social Community Service,210
+2025-11,City Facilities,73
+2025-11,Health and Safety,72
+2025-11,Licenses and Permits,69
+2025-12,Garbage and Recycling,13416
+2025-12,Parking Control Enforcement,4705
+2025-12,Roads and Transportation,4016
+2025-12,Bylaw Services,2996
+2025-12,Water and the Environment,1772
+2025-12,Citizen Services,404
+2025-12,Recreation and Culture,167
+2025-12,City Facilities,101
+2025-12,Health and Safety,93
+2025-12,Social Community Service,74
+2025-12,Licenses and Permits,59
+2026-01,Garbage and Recycling,10248
+2026-01,Roads and Transportation,6432
+2026-01,Parking Control Enforcement,6073
+2026-01,Bylaw Services,3067
+2026-01,Water and the Environment,2033
+2026-01,Citizen Services,441
+2026-01,Recreation and Culture,132
+2026-01,City Facilities,117
+2026-01,Health and Safety,68
+2026-01,Licenses and Permits,66
+2026-01,Social Community Service,56
+2026-02,Garbage and Recycling,6252
+2026-02,Roads and Transportation,5626
+2026-02,Parking Control Enforcement,4982
+2026-02,Bylaw Services,2561
+2026-02,Water and the Environment,1733
+2026-02,Citizen Services,323
+2026-02,Recreation and Culture,96
+2026-02,City Facilities,83
+2026-02,Social Community Service,61
+2026-02,Health and Safety,56
+2026-02,Licenses and Permits,48
+2026-03,Garbage and Recycling,8484
+2026-03,Roads and Transportation,6497
+2026-03,Parking Control Enforcement,4320
+2026-03,Bylaw Services,3398
+2026-03,Water and the Environment,3372
+2026-03,Citizen Services,482
+2026-03,Recreation and Culture,192
+2026-03,Social Community Service,135
+2026-03,Health and Safety,103
+2026-03,Licenses and Permits,83
+2026-03,City Facilities,80
+2026-04,Garbage and Recycling,8993
+2026-04,Roads and Transportation,6965
+2026-04,Water and the Environment,5364
+2026-04,Bylaw Services,5245
+2026-04,Parking Control Enforcement,4289
+2026-04,Recreation and Culture,802
+2026-04,Citizen Services,448
+2026-04,Social Community Service,162
+2026-04,Health and Safety,106
+2026-04,City Facilities,95
+2026-04,Licenses and Permits,87
+2026-05,Garbage and Recycling,8536
+2026-05,Bylaw Services,7121
+2026-05,Roads and Transportation,6007
+2026-05,Water and the Environment,5800
+2026-05,Parking Control Enforcement,4639
+2026-05,Recreation and Culture,1108
+2026-05,Citizen Services,424
+2026-05,Social Community Service,178
+2026-05,Health and Safety,124
+2026-05,City Facilities,110
+2026-05,Licenses and Permits,85
+2026-06,Garbage and Recycling,8974
+2026-06,Bylaw Services,7554
+2026-06,Water and the Environment,6104
+2026-06,Roads and Transportation,5182
+2026-06,Parking Control Enforcement,4551
+2026-06,Recreation and Culture,1445
+2026-06,Citizen Services,511
+2026-06,Social Community Service,223
+2026-06,Health and Safety,141
+2026-06,City Facilities,127
+2026-06,Licenses and Permits,97
+2026-07,Water and the Environment,14024
+2026-07,Garbage and Recycling,11442
+2026-07,Bylaw Services,7138
+2026-07,Roads and Transportation,5250
+2026-07,Parking Control Enforcement,4379
+2026-07,Recreation and Culture,1423
+2026-07,Citizen Services,528
+2026-07,Health and Safety,168
+2026-07,Social Community Service,167
+2026-07,City Facilities,126
+2026-07,Licenses and Permits,88
+2026-08,Garbage and Recycling,9363
+2026-08,Water and the Environment,6990
+2026-08,Bylaw Services,6343
+2026-08,Roads and Transportation,4599
+2026-08,Parking Control Enforcement,4361
+2026-08,Recreation and Culture,1146
+2026-08,Citizen Services,466
+2026-08,Health and Safety,275
+2026-08,Social Community Service,161
+2026-08,City Facilities,113
+2026-08,Licenses and Permits,84
+2026-09,Garbage and Recycling,8328
+2026-09,Bylaw Services,6477
+2026-09,Water and the Environment,6169
+2026-09,Parking Control Enforcement,4655
+2026-09,Roads and Transportation,4323
+2026-09,Recreation and Culture,833
+2026-09,Citizen Services,416
+2026-09,Social Community Service,191
+2026-09,Health and Safety,140
+2026-09,Licenses and Permits,116
+2026-09,City Facilities,92
+2026-10,Garbage and Recycling,7351
+2026-10,Bylaw Services,5208
+2026-10,Parking Control Enforcement,4852
+2026-10,Water and the Environment,4266
+2026-10,Roads and Transportation,3933
+2026-10,Recreation and Culture,466
+2026-10,Citizen Services,387
+2026-10,Social Community Service,277
+2026-10,Health and Safety,134
+2026-10,City Facilities,109
+2026-10,Licenses and Permits,85
+2026-10,Other,1
+2026-11,Garbage and Recycling,6300
+2026-11,Parking Control Enforcement,4855
+2026-11,Bylaw Services,4690
+2026-11,Roads and Transportation,3782
+2026-11,Water and the Environment,3028
+2026-11,Recreation and Culture,399
+2026-11,Citizen Services,374
+2026-11,Social Community Service,274
+2026-11,Health and Safety,119
+2026-11,Licenses and Permits,86
+2026-11,City Facilities,82
+2026-12,Garbage and Recycling,1351
+2026-12,Parking Control Enforcement,1059
+2026-12,Bylaw Services,982
+2026-12,Roads and Transportation,724
+2026-12,Water and the Environment,400
+2026-12,Citizen Services,99
+2026-12,Social Community Service,81
+2026-12,Recreation and Culture,72
+2026-12,Health and Safety,15
+2026-12,City Facilities,14
+2026-12,Licenses and Permits,12
