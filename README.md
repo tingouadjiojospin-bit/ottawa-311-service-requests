@@ -61,6 +61,24 @@ GROUP BY category;
 
 ## Power BI dashboard
 
+A 4-page report built in Power BI Desktop with a star schema (fact table, ward table and a DAX date table) and 9 DAX measures.
+
+**Overview:** volume, resolution rate, median days to resolve and online share, with monthly trend by category.
+
+![Power BI overview](assets/powerbi_overview.png)
+
+**Wards:** requests per 1,000 residents in 2025, by ward and sector.
+
+![Power BI wards](assets/powerbi_wards.png)
+
+**Service performance:** median days to resolve, share resolved within 1 day and active backlog by category.
+
+![Power BI performance](assets/powerbi_performance.png)
+
+**Channels and timing:** channel mix, online share by month and requests by day of week.
+
+![Power BI channels](assets/powerbi_channels.png)
+
 The clean tables for Power BI are in [`data/powerbi/`](data/powerbi): `service_requests.parquet` (fact table) and `wards.csv` (ward name, sector and 2021 population).
 The data model, DAX measures and report pages are explained step by step in [`POWERBI_GUIDE.md`](POWERBI_GUIDE.md).
 
@@ -104,7 +122,7 @@ python run_analysis.py     # runs the SQL queries, saves results/ and assets/
 │   └── analysis.sql       # 11 analysis queries
 ├── data/powerbi/          # clean files for Power BI
 ├── results/               # query results (CSV)
-├── assets/                # charts
+├── assets/                # charts and Power BI screenshots
 └── POWERBI_GUIDE.md       # how to build the dashboard
 ~~~
 
